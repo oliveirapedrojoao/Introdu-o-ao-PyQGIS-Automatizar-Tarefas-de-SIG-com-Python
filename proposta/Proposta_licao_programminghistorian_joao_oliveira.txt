@@ -1,0 +1,70 @@
+# Proposta de nova lição para o Programming Historian
+
+---
+
+Nome: João Pedro Oliveira
+E-mail: oliveirajoaopedro79@gmail.com
+
+**1.** Qual é o título proposto para sua lição?
+
+Introdução ao PyQGIS: Automatizar Tarefas de SIG com Python
+
+**2.** Que tipo de lição você está propondo?
+- [x] Uma lição original em língua portuguesa
+- [ ] Uma tradução para o português de uma lição original publicada em espanhol, francês ou inglês
+
+**3.** Se você está propondo uma lição original, explique como sua proposta pode apoiar, expandir ou complementar as lições já publicadas.
+
+O Programming Historian em português possui duas temáticas que não se cruzam: as lições de Python e as de QGIS. As quatro lições de QGIS disponíveis tratam da instalação, da criação de camadas vetoriais no QGIS 2.0, da geocodificação e do georreferenciamento no QGIS 3.20, sempre pela interface gráfica. Nenhuma das apresentadas ensina a programar dentro do QGIS, nem aborda a trabalhar com funções específicas como o Processing, a análise espacial, como a junção de atributos pela localização ou a agregação de polígonos, ou a exportação automática de mapas. Nas outras edições, a maioria das lições de QGIS foi escrita para o QGIS 2.0, e as lições inglesas que juntam Python e mapas (Folium, Leaflet) produzem mapas para a web, fora de um SIG.
+
+Esta lição liga as duas lições num tronco comum: o python. Serve de introdução a "Geocodificando Dados Históricos com o QGIS" e "Georreferenciamento com o QGIS 3.20", cujos passos manuais o leitor passa a poder repetir por código. Ou seja, serve de uma lição de nível intermédio de conhecimento após o utilizador dominar as restantes lições.
+
+Responde, de igual forma, a uma necessidade de atualização do software. O QGIS 4.0 passou o programa interno para o Qt6, e a versão 4.2 é a primeira de suporte prolongado (LTR) da série 4. Parte do código PyQGIS que circula na internet deixou de funcionar, e uma introdução escrita para a 4.2 dá aos leitores lusófonos uma base estável e documentada.
+
+Por fim, traz ao diretório de lições dentro do Programming Historian uma ideia que lhe falta: o mapa como resultado reprodutível. O mapa refaz-se a partir de um script que regista cada decisão tomada, como os filtros, o sistema de coordenadas, a agregação, o indicador calculado e a simbologia.
+
+**4.** Se você está propondo uma lição original, descreva o que os leitores poderão aprender com ela:
+
+No fim da lição, o leitor será capaz de executar código Python na central de comando e no editor do QGIS e de aceder ao projeto e às camadas através da API PyQGIS. Saberá carregar, consultar, filtrar e editar camadas vetoriais a partir de ficheiros CSV e GeoPackage, tendo em conta o sistema de coordenadas de referência. Conseguirá aplicar por código determinados algoritmos como o Processing para reprojetar, juntar atributos pela localização, dissolver polígonos e calcular um indicador, como o número de museus por 1.000 km², e saberá definir a simbologia e exportar um mapa sem passar pela interface. Por fim, saberá reunir estes passos num script reprodutível que documenta as decisões tomadas na construção de um mapa.
+
+**5.** Conte um pouco sobre como você chegou a utilizar esse método ou ferramenta em seu trabalho nas humanidades:
+Sou investigador colaborador no DHLab da NOVA FCSH e fui bolseiro de investigação no INESC-ID, do Instituto Superior Técnico da Universidade de Lisboa. Sou licenciado em História (2023) e mestre em Curadoria e Humanidades Digitais (2026), ambos os graus obtidos na NOVA FCSH, onde frequento atualmente o Doutoramento em História (2026–2030).
+No âmbito do mestrado, desenvolvi uma coleção digital de imprensa periódica na plataforma Omeka S, cuja interface personalizei através de HTML e JavaScript, com o objetivo de melhorar a apresentação, visualização e interação com os conteúdos. Posteriormente, desenvolvi, recorrendo a HTML, JavaScript e Python, funcionalidades de georreferenciação dos elementos presentes na coleção digital. Utilizo igualmente Python na análise computacional de debates parlamentares. Os projetos desenvolvidos e as aplicações das diferentes linguagens de programação encontram-se disponíveis nos repositórios públicos da minha conta de GitHub.
+No âmbito do meu projeto de georreferenciação dos movimentos sociais em Portugal, em 1974, utilizei o QGIS como principal ferramenta de trabalho, recorrendo às suas funcionalidades e configurações internas para a representação, organização e tratamento dos dados georreferenciados. Posteriormente, recorri ao PyQGIS para automatizar e otimizar o processamento, tratamento e visualização de grandes volumes de dados, permitindo ultrapassar limitações que não poderiam ser resolvidas apenas através das funcionalidades convencionais do software.
+
+**6.** Se você está propondo uma lição original, descreva o estudo de caso que pretende utilizar como base da lição.
+A lição apresenta uma metodologia replicável de georreferenciação e análise espacial, utilizando como exemplo a localização dos museus em Portugal a partir de dados recolhidos no Wikidata. Embora centrada neste exemplo, a abordagem pode ser aplicada a outros objetos de estudo, como arquivos, bibliotecas, monumentos ou acontecimentos com localização geográfica conhecida.
+Para os exercícios, são disponibilizados dois conjuntos de dados abertos: um ficheiro CSV com 554 museus em Portugal, incluindo identificadores, tipologias, datas e coordenadas geográficas, e um ficheiro GeoPackage com os limites administrativos dos 278 concelhos de Portugal continental, extraídos da CAOP 2025.
+Através de 25 blocos de código, o leitor aprende a utilizar o QGIS e o PyQGIS para carregar, explorar, filtrar e transformar dados geográficos, associar museus a concelhos e distritos, calcular a sua distribuição e densidade por cada 1.000 km² e produzir mapas. Os procedimentos são posteriormente reunidos num único script, cuja execução fora da interface gráfica do QGIS é apresentada num apêndice.
+A lição integra ainda uma reflexão crítica sobre a qualidade e as limitações dos dados do Wikidata, destacando a ausência de informação sobre o ano de fundação ou abertura em 292 museus, a falta de identificação temática em quase metade dos registos e a escassez de informação sobre as entidades gestoras. Por fim, demonstra como a utilização de indicadores de densidade, em complemento aos valores absolutos, permite produzir diferentes interpretações da distribuição territorial dos museus em Portugal.
+
+**7.** Se você está propondo uma tradução, pretende adaptar ou localizar o estudo de caso da lição original para a comunidade lusófona?
+
+Não se aplica: é uma lição original.
+
+**8.** Se você está propondo uma lição original, explique como a escolha de software e dados da sua lição se alinha ao nosso compromisso com a ciência aberta:
+
+A lição assenta só em software livre. O QGIS tem licença GNU GPL e funciona em Windows, macOS e Linux. Traz o Python integrado, por isso o leitor não precisa de instalar mais nada. A API PyQGIS e a caixa de ferramentas Processing fazem parte da instalação base, e a lição não usa complementos de terceiros.
+Os dados são abertos e estão em formatos abertos, CSV e GeoPackage. O extrato do Wikidata está em domínio público (CC0). A CAOP é disponibilizada gratuitamente pela DGT cuja licença é CC BY 4.0.
+A lição não usa serviços pagos, chaves de API, contas, cartão de crédito nem mapas de fundo comerciais.
+
+**9.** Se você está propondo uma lição original, como o método ou ferramenta poderia ser aplicado ou adaptado a dados em outras línguas além do português?
+
+O método não depende da língua dos dados. O PyQGIS trabalha com texto em UTF-8, e os mesmos passos servem para fontes em qualquer língua ou sistema de escrita. A consulta ao Wikidata, incluída no apêndice 1 da lição, adapta-se mudando o país. Assim geram-se conjuntos equivalentes para o Brasil, Angola, Moçambique ou qualquer outro país lusófono ou fora dos PALOP, juntando os limites administrativos abertos de cada um, como os municípios e estados do IBGE no caso do Brasil. A lição tem uma secção própria sobre esta adaptação.
+
+Há também uma questão linguística que a lição explica. A interface do QGIS está traduzida para português, mas as classes da API e os identificadores dos algoritmos da função Processing estão sempre em inglês. A lição mostra como encontrar o identificador de um algoritmo a partir da interface traduzida, o que serve a leitores de qualquer língua que usem o QGIS traduzido.
+
+**10.** Se você está propondo uma lição original, descreva eventuais pré-requisitos técnicos e limitações de acesso à ferramenta ou método.
+
+Para acompanhar a lição, o leitor deverá ter o QGIS 4.4.0 instalado, conhecimentos básicos de Python (nomeadamente sobre variáveis, listas e ciclos) e familiaridade com a abertura e gestão de camadas vetoriais no QGIS. A lição é compatível com Windows, macOS e Linux, podendo ser executada em computadores com recursos modestos, uma vez que os conjuntos de dados utilizados ocupam aproximadamente 1,1 MB. Apenas é necessária uma ligação à internet para descarregar o software e os ficheiros de dados.
+
+Importa, contudo, assinalar duas limitações. Em primeiro lugar, a execução de scripts fora da interface gráfica do QGIS requer configurações específicas para cada sistema operativo. Por esse motivo, os exercícios são desenvolvidos diretamente no ambiente do QGIS, sendo a execução autónoma dos scripts abordada no segundo apêndice da lição. Em segundo lugar, a transição para o Qt6 introduziu incompatibilidades com parte do código anteriormente utilizado. Para garantir a compatibilidade, todo o código foi testado nas versões QGIS 3.34.16 e QGIS 4.4.0 (Auckland), recorrendo-se a soluções compatíveis com ambas as séries.
+
+**11.** Link opcional para código de exemplo em seu repositório pessoal no GitHub:
+Aqui: https://github.com/oliveirapedrojoao/Introdu-o-ao-PyQGIS-Automatizar-Tarefas-de-SIG-com-Python
+
+**12.** Link opcional para um trecho preliminar da lição no seu repositório pessoal no GitHub:
+Aqui: https://github.com/oliveirapedrojoao/Introdu-o-ao-PyQGIS-Automatizar-Tarefas-de-SIG-com-Python/blob/main/licao/introducao-pyqgis.md
+A lição encontra-se integralmente redigida no GitHub, em conformidade com as normas e os requisitos editoriais estabelecidos no website de contribuições do Programming Historian. O repositório reúne a versão da lição em formato Markdown, o presente documento, os conjuntos de dados utilizados nos exercícios e a documentação complementar associada ao projeto.
+
+
