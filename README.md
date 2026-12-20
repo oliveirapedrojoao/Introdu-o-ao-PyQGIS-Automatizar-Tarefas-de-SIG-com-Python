@@ -66,19 +66,6 @@ O ficheiro [`assets/introducao-pyqgis/LEIA-ME.md`](assets/introducao-pyqgis/LEIA
 
 O script cria `mapa_museus.png` e `mapa_museus.pdf` na mesma pasta. Para o executar sem abrir a interface do QGIS, siga o Apêndice 2 da lição.
 
-## Submissão ao *Programming Historian*
-
-Segundo as [diretrizes para autores](https://programminghistorian.org/pt/directrizes-autor):
-
-1. Enviar o formulário em `proposta/` para portugues@programminghistorian.org
-2. Se a proposta for aceite, entregar a lição em `licao/`, as figuras de `images/introducao-pyqgis/` e os dados de `assets/introducao-pyqgis/`, cada conjunto à parte
-
-Antes do envio, falta:
-
-- [ ] Preencher o e-mail, o parágrafo pessoal da pergunta 5 e as ligações das perguntas 11 e 12 do formulário
-- [ ] Confirmar com a DGT a licença da CAOP e a autorização para redistribuir o extrato
-- [ ] Testar o código no QGIS 4.4 LTR, em Windows, macOS e Linux, e refazer as capturas nessa versão
-
 ## Licença
 
 O texto, as figuras e o código estão sob a licença [Creative Commons Atribuição 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/deed.pt) (CC BY 4.0). Os dados têm licenças próprias, indicadas em [`LICENSE.md`](LICENSE.md).
