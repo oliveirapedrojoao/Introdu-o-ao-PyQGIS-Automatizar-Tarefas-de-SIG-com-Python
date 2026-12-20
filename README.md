@@ -22,7 +22,7 @@ No fim da lição, quem a seguir será capaz de:
 
 A lição é de nível intermédio. Pressupõe que o leitor já sabe abrir uma camada no QGIS e conhece as noções básicas de Python, como variáveis, listas, dicionários e ciclos `for`.
 
-## O Que Se Espera Atingir
+## O Que se espera atingir
 
 A lição termina com quatro resultados:
 
@@ -92,19 +92,6 @@ O ficheiro [`assets/introducao-pyqgis/LEIA-ME.md`](assets/introducao-pyqgis/LEIA
 3. Abra `mapa_museus.py` no editor de Python do QGIS e execute-o
 
 O script cria `mapa_museus.png` e `mapa_museus.pdf` na mesma pasta. Para o executar sem abrir a interface do QGIS, siga o Apêndice 2 da lição.
-
-## Submissão ao *Programming Historian*
-
-Segundo as [diretrizes para autores](https://programminghistorian.org/pt/directrizes-autor):
-
-1. Enviar o formulário em `proposta/` para portugues@programminghistorian.org
-2. Se a proposta for aceite, entregar a lição em `licao/`, as figuras de `images/introducao-pyqgis/` e os dados de `assets/introducao-pyqgis/`, cada conjunto à parte
-
-Antes do envio, falta:
-
-- [ ] Preencher o e-mail, o parágrafo pessoal da pergunta 5 e as ligações das perguntas 11 e 12 do formulário
-- [ ] Confirmar com a DGT a licença da CAOP e a autorização para redistribuir o extrato
-- [ ] Testar o código no QGIS 4.4 LTR, em Windows, macOS e Linux, e refazer as capturas nessa versão
 
 ## Licença
 
