@@ -31,10 +31,6 @@ A lição termina com quatro resultados:
 3. **Uma leitura crítica da fonte**, que mostra o que o Wikidata regista e o que fica de fora: a cobertura desigual entre regiões, os tipos de museu genéricos, os anos em falta e a ausência da entidade gestora
 4. **Um método transferível**, que o leitor pode aplicar aos seus próprios dados com localização, como arquivos, bibliotecas, monumentos ou acontecimentos, e a outros países
 
-O mapa final da lição:
-
-![Mapa de Portugal continental com os 18 distritos em cinco tons de cinzento, conforme o número de museus por 1.000 km², e os museus como pontos coloridos por tipo. Lisboa tem o tom mais escuro e o Porto o seguinte; Bragança, Vila Real e Évora têm o mais claro.](images/introducao-pyqgis/introducao-pyqgis-13.png)
-
 ## Ler a Lição
 
 - [`pre-visualizacao/introducao-pyqgis.md`](pre-visualizacao/introducao-pyqgis.md): versão que o GitHub mostra com as 13 figuras
