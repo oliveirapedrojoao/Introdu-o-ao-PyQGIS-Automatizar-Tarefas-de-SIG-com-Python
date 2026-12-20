@@ -1,0 +1,10 @@
+mapa = QgsLayoutItemMap(composicao)
+composicao.addLayoutItem(mapa)
+mapa.attemptMove(QgsLayoutPoint(10, 25))
+mapa.attemptResize(QgsLayoutSize(190, 240))
+mapa.setCrs(QgsCoordinateReferenceSystem("EPSG:3763"))
+mapa.setLayers([continente, por_distrito])
+
+extensao = por_distrito.extent()
+extensao.grow(15000)
+mapa.zoomToExtent(extensao)
