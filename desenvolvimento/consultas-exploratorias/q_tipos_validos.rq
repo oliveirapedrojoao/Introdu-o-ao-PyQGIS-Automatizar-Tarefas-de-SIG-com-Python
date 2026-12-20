@@ -1,0 +1,6 @@
+SELECT ?t ?tLabel (COUNT(DISTINCT ?m) AS ?n) (SAMPLE(?viaPat) AS ?via_patrimonio) WHERE {
+  ?m wdt:P17 wd:Q45 ; wdt:P625 ?c ; wdt:P31 ?t .
+  ?t wdt:P279* wd:Q33506 .
+  BIND(EXISTS { ?t wdt:P279* wd:Q210272 } AS ?viaPat)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "pt,en". }
+} GROUP BY ?t ?tLabel ORDER BY DESC(?n)

@@ -1,0 +1,4 @@
+SELECT ?d ?dLabel (COUNT(DISTINCT ?i) AS ?n) WHERE {
+  ?i wdt:P1435 ?d ; wdt:P17 wd:Q45 ; wdt:P625 ?c .
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "pt". }
+} GROUP BY ?d ?dLabel ORDER BY DESC(?n) LIMIT 12

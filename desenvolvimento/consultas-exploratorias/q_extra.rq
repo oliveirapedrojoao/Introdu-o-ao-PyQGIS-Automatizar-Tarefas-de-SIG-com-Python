@@ -1,0 +1,5 @@
+SELECT (COUNT(DISTINCT ?m) AS ?total) (COUNT(DISTINCT ?mf) AS ?com_fundacao) (COUNT(DISTINCT ?mp) AS ?com_p131) WHERE {
+  ?m wdt:P31/wdt:P279* wd:Q33506 ; wdt:P17 wd:Q45 ; wdt:P625 ?c .
+  OPTIONAL { ?m wdt:P571 ?f . BIND(?m AS ?mf) }
+  OPTIONAL { ?m wdt:P131 ?l . BIND(?m AS ?mp) }
+}
