@@ -1,4 +1,0 @@
-SELECT ?rede ?redeLabel (COUNT(DISTINCT ?m) AS ?n) WHERE {
-  ?m wdt:P31/wdt:P279* wd:Q33506 ; wdt:P17 wd:Q45 ; wdt:P463 ?rede .
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "pt,en". }
-} GROUP BY ?rede ?redeLabel ORDER BY DESC(?n) LIMIT 15
