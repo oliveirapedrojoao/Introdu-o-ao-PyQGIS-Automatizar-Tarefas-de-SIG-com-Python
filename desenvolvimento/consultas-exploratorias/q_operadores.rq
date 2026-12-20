@@ -1,0 +1,5 @@
+SELECT ?op ?opLabel (COUNT(DISTINCT ?m) AS ?n) WHERE {
+  ?m wdt:P31/wdt:P279* wd:Q33506 ; wdt:P17 wd:Q45 ; wdt:P625 ?c .
+  { ?m wdt:P137 ?op } UNION { ?m wdt:P127 ?op }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "pt,en". }
+} GROUP BY ?op ?opLabel ORDER BY DESC(?n) LIMIT 40
